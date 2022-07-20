@@ -4,7 +4,7 @@ _Last updated on 18.07.2022_
 
 The web application is accessible via both desktop and mobile and on almost all modern browsers. On clicking the [link](https://koala-planner.vercel.app/), you will be brought to the landing page of the web application. There you will find random fun facts about koalas with a Wikipedia source if you would like to read up more about them.
 
-Hanging around the landing page, you would notice some cute little paw prints fading into the screen (only available on desktop view) and slowly fading out. From here, you may click on “**Get Started**” to either navigate to register for an account, if you are a new user, or login if you already have an account with us.
+Hanging around the landing page, you would notice some cute little paw prints fading into the screen (only available on desktop view) and slowly fading out. From here, you may click on “Get Started” to either navigate to register for an account, if you are a new user, or login if you already have an account with us.
 
 ### Registration
 
