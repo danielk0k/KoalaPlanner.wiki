@@ -19,3 +19,61 @@ _**[Version 1]**_ Please enter a unique username as if the username you have inp
 _**[Version 2]**_ Username is no longer required as part of the sign up procedure. The default username would be the entered email address.
 
 After you have successfully signed up to the application, a success prompt will appear on the top right corner of the screen and you will be automatically redirected to the main web application.
+
+### Login
+
+Upon navigating to the login/ sign in page, you may input the required login credentials, namely email address and password.
+
+- If you are a new user, you may click on “Sign Up” to create a new account.
+- Similar prompts will appear to indicate whether the action performed was successful or unsuccessful (e.g. An error prompt would show when you accidentally enter the wrong set of login credentials and hence the account does not exist).
+- _**[Version 2]**_ Users can request for a recovery link which will be sent to their registered email to reset their login password.
+
+## Features
+
+### Profile Dashboard
+
+When logged in, you will be directed to the default page of the web application - the profile page. Here you will see your username and avatar picture (if you have uploaded one).
+- Under task breakdown, some useful information would be shown about your progress, namely how many tasks are due this week and completed this week.
+- This gives you a quick summary of the tasks at hand so that you can zoom in on what’s important.
+
+### Kanban Board
+
+The main feature of the Koala Planner is the kanban board, which has been designed to be minimalistic and focused.
+
+_**[Version 1]**_ There are 3 columns of the kanban board to allow for clearer organisation of your tasks.
+- To Do: are tasks which are new or that you have yet to start
+- In Progress: are tasks which are pending or that you are in the midst of completing
+- Completed: are tasks which you have completed (HOORAY!)
+
+_**[Version 2]**_ Columns are fully customisable and draggable. Simply click on the top right menu icon to create a new column.
+
+#### Create a New Task
+
+_**[Version 1]**_ Simply navigate to the button on the top right corner of the screen to add a new task to the kanban board. A popup form overlaying the entire screen would appear for you to fill in the relevant details of the task, such as
+- Category: “To Do”, “In Progress” or “Completed”
+- Title and Description
+- Due by: When is this task due?
+- Tag colour: choose among the 8 beautiful colours
+
+_**[Version 2]**_ Click on the plus sign on each of the individual column headers to create a new task for that column. To delete the column, click on the cross icon.
+
+#### Edit a Task
+
+Click on the task to view the full details of the task. Navigate to the edit button on the popup overlay and make the necessary changes such as correcting the misspelling or change the tag colour from orange to purple.
+
+#### Delete a Task
+
+Realised you accidentally created a duplicate task?! Don’t worry :) Simply click on the task and navigate to the delete button at the bottom of the popup overlay to delete the task.
+
+#### Complete a Task
+
+_**[Version 1]**_ Finally completed your task? Move that task to the completed column by clicking on the task and dragging it over to the column. You can also arrange the order of the tasks within the columns, so that you can put the most urgent ones at the top.
+- Do note that once you mark a task as completed, it will no longer be editable unless you decide to shift it back to the other columns.
+
+_**[Version 2]**_ When you have completed your task, simply mark it as completed and it will automatically be shifted from the original column to a completed list. The completed list of tasks is shown on a side panel and can be cleared. Do note that this action is final and cannot be reverted.
+
+### Settings
+
+Personalise your account by uploading an avatar image or changing your username. You may also update your login credentials at the bottom.
+- Do note that if you intend to change your login email address, a confirmation email will be sent to the new address to confirm the change.
+- A prompt will appear on the top right corner of the screen to indicate if the action was successful or unsuccessful.
